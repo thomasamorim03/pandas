@@ -40,3 +40,4 @@ df_clientes.dtypes
 
 # %%
 df_clientes.describe()
+df_clientes.describe()
