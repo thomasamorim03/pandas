@@ -37,3 +37,6 @@ df_clientes.info()
 # %%
 
 df_clientes.dtypes
+
+# %%
+df_clientes.describe()
